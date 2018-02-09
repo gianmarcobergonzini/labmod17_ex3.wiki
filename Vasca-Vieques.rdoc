@@ -1,6 +1,7 @@
 https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex3/master/img/tutorial/a.png
 La forma iniziale per la vasca è un cilindro composto da 10 Sides e 5  Height Segments (utili poi per andare a modellare le finiture presenti lungo la superficie esterna della vasca). Ho eliminato la faccia superiore e inferiore 
 
+
 https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex3/master/img/tutorial/b.png
 La forma iniziale è generata dal comando EDIT POLY. Ho impostato la vista “Top” e ho allungato la forma iniziale spostando con il comando “Move” le 4 facce che andranno poi a definire la parte incurvata della vasca. Come si vede in figura la forma generata è la struttura principale della vasca
 
